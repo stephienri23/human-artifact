@@ -1,10 +1,314 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Human-Artifact <3 rocky from project hail mary. </title>
-  </head>
-  <body>
-    <h1>Hello, honor's professor.</h1>
-    <p>This is stephanie's work. Her human artifact will be hosted here :p.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Memory Box // Sentiment Archive</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Master Lens Switcher (Human View vs. Algorithmic View) -->
+  <input type="checkbox" id="algo-lens-toggle" class="hidden-control">
+
+  <div class="page-wrapper">
+
+    <!-- Scrapbook Box Lid Header -->
+    <header class="box-lid">
+      <div class="tape top-left"></div>
+      <div class="tape top-right"></div>
+      <p class="stamp">HUMAN ARTIFACT // NON-ALGORITHMIC RELIQUARY</p>
+      
+      <!-- Ransom-Note Cutout Title -->
+      <h1 class="cutout-title" aria-label="Memory Box">
+        <span class="cut c1">M</span>
+        <span class="cut c2">e</span>
+        <span class="cut c3">m</span>
+        <span class="cut c4">o</span>
+        <span class="cut c5">r</span>
+        <span class="cut c6">y</span>
+        <span class="space"></span>
+        <span class="cut c7">B</span>
+        <span class="cut c8">o</span>
+        <span class="cut c9">x</span>
+      </h1>
+
+      <p class="intro-note human-copy">
+        Algorithms organize our lives by timestamps, file size, and engagement metrics. Inside this box, nothing is chronological—everything is kept strictly for the emotional weight it refuses to lose.
+      </p>
+      <p class="intro-note algo-copy">
+        SYSTEM NOTICE: Viewing database in RAW METADATA MODE. Sentimental context suppressed. Displaying utility scores, storage overhead, and obsolescence flags.
+      </p>
+
+      <!-- Interactive Lens Switcher Button -->
+      <div class="lens-bar">
+        <label for="algo-lens-toggle" class="lens-switch">
+          <span class="switch-human">Curator Lens: Human Sentiment</span>
+          <span class="switch-algo">Curator Lens: Algorithmic Audit (Click to Switch)</span>
+        </label>
+      </div>
+    </header>
+
+    <main class="box-interior">
+      <!-- Pure CSS State Filters -->
+      <input type="radio" name="emotion" id="filter-all" class="hidden-control" checked>
+      <input type="radio" name="emotion" id="filter-nostalgia" class="hidden-control">
+      <input type="radio" name="emotion" id="filter-comfort" class="hidden-control">
+      <input type="radio" name="emotion" id="filter-regret" class="hidden-control">
+
+      <nav class="filter-tabs" aria-label="Filter keepsakes by emotion">
+        <label for="filter-all">All Keepsakes (6)</label>
+        <label for="filter-nostalgia">Unresolved Nostalgia</label>
+        <label for="filter-comfort">Quiet Comfort</label>
+        <label for="filter-regret">Lingering Regret</label>
+      </nav>
+
+      <!-- Scrapbook Grid -->
+      <section class="keepsake-grid">
+
+        <!-- Artifact 1 -->
+        <div class="card-slot nostalgia">
+          <input type="checkbox" id="preserve-1" class="preserve-check hidden-control" checked>
+          <article class="keepsake tilt-left">
+            <div class="washi-tape"></div>
+            <div class="polaroid-frame ornate">
+              <div class="photo-art art-hoodie">
+                <span class="art-icon">&#9825;</span>
+                <p class="human-copy">THRIFT FIND // 2004 TAG</p>
+                <p class="algo-copy">SKU_001 // WEAR: 68%</p>
+              </div>
+              <p class="polaroid-caption">Faded Y2K Zip-Up</p>
+            </div>
+            <span class="emotion-stamp human-copy">Unresolved Nostalgia</span>
+            <span class="emotion-stamp algo-copy">CATEGORY: USED TEXTILE // LOW RESALE</span>
+            <h2>The Oversized Thrift Hoodie</h2>
+            <p class="snippet human-copy">Frayed cuffs, heavy faded cotton, and a metal zipper that still catches halfway up.</p>
+            <p class="snippet algo-copy">Condition: Fair. Frayed seams reduce market valuation by 42%. Recommended action: Donate or recycle.</p>
+            <div class="card-actions">
+              <a href="#modal-1" class="open-note">Inspect Artifact &rarr;</a>
+              <label for="preserve-1" class="keep-toggle">
+                <span class="kept-text">&#9733; Kept in Box</span>
+                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+              </label>
+            </div>
+          </article>
+        </div>
+
+        <!-- Artifact 2 -->
+        <div class="card-slot regret">
+          <input type="checkbox" id="preserve-2" class="preserve-check hidden-control" checked>
+          <article class="keepsake tilt-right">
+            <div class="washi-tape pink"></div>
+            <div class="sticky-note">
+              <p class="handwriting human-copy">"I kept typing and deleting this until 2:00 AM, then locked my phone and went to sleep..."</p>
+              <p class="handwriting algo-copy">[UNSENT_DRAFT.TXT // 412 CHARS // IDLE 480 DAYS]</p>
+              <span class="date-stamp">Notes App // Unsent</span>
+            </div>
+            <span class="emotion-stamp human-copy">Lingering Regret</span>
+            <span class="emotion-stamp algo-copy">CATEGORY: UNINDEXED TEXT // 4 KB</span>
+            <h2>Unsent Notes App Draft</h2>
+            <p class="snippet human-copy">Four paragraphs buried between a grocery list and organic chemistry reminders.</p>
+            <p class="snippet algo-copy">Zero engagement metrics. Never transmitted. Flagged as redundant local text data.</p>
+            <div class="card-actions">
+              <a href="#modal-2" class="open-note">Inspect Artifact &rarr;</a>
+              <label for="preserve-2" class="keep-toggle">
+                <span class="kept-text">&#9733; Kept in Box</span>
+                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+              </label>
+            </div>
+          </article>
+        </div>
+
+        <!-- Artifact 3 -->
+        <div class="card-slot comfort">
+          <input type="checkbox" id="preserve-3" class="preserve-check hidden-control" checked>
+          <article class="keepsake tilt-slight-left">
+            <div class="washi-tape"></div>
+            <div class="ticket-stub">
+              <div class="ticket-top">
+                <span>BOOKSHOP RECEIPT</span>
+                <span>PG. 112</span>
+              </div>
+              <p class="ticket-main">CREASES &amp; BLACK INK</p>
+              <p class="ticket-sub">ADMIT ONE TO ESCAPISM</p>
+            </div>
+            <span class="emotion-stamp human-copy">Quiet Comfort</span>
+            <span class="emotion-stamp algo-copy">CATEGORY: PAPER EPHEMERA // EXPIRED</span>
+            <h2>Dog-Eared Mythology Paperback</h2>
+            <p class="snippet human-copy">A cracked spine and a faded thermal receipt acting as a permanent time capsule.</p>
+            <p class="snippet algo-copy">Return window closed. Thermal ink degradation at 74%. Non-searchable physical format.</p>
+            <div class="card-actions">
+              <a href="#modal-3" class="open-note">Inspect Artifact &rarr;</a>
+              <label for="preserve-3" class="keep-toggle">
+                <span class="kept-text">&#9733; Kept in Box</span>
+                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+              </label>
+            </div>
+          </article>
+        </div>
+
+        <!-- Artifact 4 -->
+        <div class="card-slot comfort">
+          <input type="checkbox" id="preserve-4" class="preserve-check hidden-control" checked>
+          <article class="keepsake tilt-slight-right">
+            <div class="washi-tape blue"></div>
+            <div class="polaroid-frame">
+              <div class="photo-art art-study">
+                <span class="art-icon">&#9789;</span>
+                <p class="human-copy">03:14 AM // IMG_4092.PNG</p>
+                <p class="algo-copy">LOW_RES // BLUR_SCORE: 0.89</p>
+              </div>
+              <p class="polaroid-caption">iced coffee &amp; desk lamp</p>
+            </div>
+            <span class="emotion-stamp human-copy">Quiet Comfort</span>
+            <span class="emotion-stamp algo-copy">CATEGORY: ACCIDENTAL CAPTURE // 1.4 MB</span>
+            <h2>3:14 AM Accidental Screenshot</h2>
+            <p class="snippet human-copy">A blurry camera roll capture saved right after finishing a brutal problem set.</p>
+            <p class="snippet algo-copy">No faces detected. Poor lighting. Suggested for automated storage cleanup.</p>
+            <div class="card-actions">
+              <a href="#modal-4" class="open-note">Inspect Artifact &rarr;</a>
+              <label for="preserve-4" class="keep-toggle">
+                <span class="kept-text">&#9733; Kept in Box</span>
+                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+              </label>
+            </div>
+          </article>
+        </div>
+
+        <!-- Artifact 5 -->
+        <div class="card-slot nostalgia">
+          <input type="checkbox" id="preserve-5" class="preserve-check hidden-control" checked>
+          <article class="keepsake tilt-right">
+            <div class="washi-tape blue"></div>
+            <div class="ticket-stub">
+              <div class="ticket-top">
+                <span>PLAYLIST EXPORT</span>
+                <span>04:12 MIN</span>
+              </div>
+              <p class="ticket-main">TRACK 07 // UNPLAYED</p>
+              <p class="ticket-sub">SHARED AT 11:58 PM</p>
+            </div>
+            <span class="emotion-stamp human-copy">Unresolved Nostalgia</span>
+            <span class="emotion-stamp algo-copy">CATEGORY: AUDIO STREAM // SKIPPED</span>
+            <h2>A Song Shared Once in 2023</h2>
+            <p class="snippet human-copy">Skipped every time it comes on shuffle, yet never removed from the playlist.</p>
+            <p class="snippet algo-copy">Skip rate: 100% over last 180 days. Algorithm recommends removing from rotation.</p>
+            <div class="card-actions">
+              <a href="#modal-5" class="open-note">Inspect Artifact &rarr;</a>
+              <label for="preserve-5" class="keep-toggle">
+                <span class="kept-text">&#9733; Kept in Box</span>
+                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+              </label>
+            </div>
+          </article>
+        </div>
+
+        <!-- Artifact 6 -->
+        <div class="card-slot regret">
+          <input type="checkbox" id="preserve-6" class="preserve-check hidden-control" checked>
+          <article class="keepsake tilt-left">
+            <div class="washi-tape pink"></div>
+            <div class="sticky-note">
+              <p class="handwriting human-copy">"Folded into a tiny square at the bottom of a tote bag—two movie stubs from a rainy Sunday."</p>
+              <p class="handwriting algo-copy">[TICKET_STUB // EVENT_CONCLUDED // $0.00]</p>
+              <span class="date-stamp">Paper Stub // Faded</span>
+            </div>
+            <span class="emotion-stamp human-copy">Lingering Regret</span>
+            <span class="emotion-stamp algo-copy">CATEGORY: VOID BARCODE // OBSOLETE</span>
+            <h2>Faded Matinee Ticket Stubs</h2>
+            <p class="snippet human-copy">The ink has almost vanished, leaving two blank rectangles of cardstock that still carry an afternoon.</p>
+            <p class="snippet algo-copy">Barcode expired. Transaction completed. Zero ongoing functional utility.</p>
+            <div class="card-actions">
+              <a href="#modal-6" class="open-note">Inspect Artifact &rarr;</a>
+              <label for="preserve-6" class="keep-toggle">
+                <span class="kept-text">&#9733; Kept in Box</span>
+                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+              </label>
+            </div>
+          </article>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Unfolded Letter Modals with Interactive Perspective Tabs -->
+    <div id="modal-1" class="modal">
+      <div class="letter-paper">
+        <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
+        <span class="emotion-stamp">Unresolved Nostalgia</span>
+        <h2>The Oversized Thrift Hoodie</h2>
+        <p><strong>The Human Backstory:</strong> Pulled from the back of a crowded rack on an ordinary afternoon, this piece carries the weight of an era I barely lived through yet somehow miss. Wearing it feels like borrowing someone else’s comfort.</p>
+        <div class="algo-box">
+          <strong>Why the Algorithm Fails:</strong> Resale apps index this strictly by fabric blend, pit-to-pit measurements, and condition score ("Good - Minor Wear"). No metadata field measures the safety of an oversized sleeve.
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-2" class="modal">
+      <div class="letter-paper">
+        <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
+        <span class="emotion-stamp">Lingering Regret</span>
+        <h2>Unsent Notes App Draft</h2>
+        <p><strong>The Human Backstory:</strong> Written when emotions were too loud to keep inside, left behind when silence felt safer. It has sat untouched for months, outlasting dozens of deleted photos.</p>
+        <div class="algo-box">
+          <strong>Why the Algorithm Fails:</strong> Indexed solely by "Last Modified Date" and character count. A database cannot distinguish between a shopping list and hesitation.
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-3" class="modal">
+      <div class="letter-paper">
+        <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
+        <span class="emotion-stamp">Quiet Comfort</span>
+        <h2>Dog-Eared Mythology Paperback</h2>
+        <p><strong>The Human Backstory:</strong> Every bent page corner marks a night spent escaping reality for a few hours. The faded receipt tucked inside page 112 preserves the exact afternoon I bought it.</p>
+        <div class="algo-box">
+          <strong>Why the Algorithm Fails:</strong> E-readers track reading speed, completion percentages, and crowd-sourced highlights—erasing the physical proof that a book was loved.
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-4" class="modal">
+      <div class="letter-paper">
+        <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
+        <span class="emotion-stamp">Quiet Comfort</span>
+        <h2>3:14 AM Accidental Screenshot</h2>
+        <p><strong>The Human Backstory:</strong> Taken by accident when locking my screen late at night. Looking at it brings back the exact quiet of a desk lamp and the relief of finally surviving finals week.</p>
+        <div class="algo-box">
+          <strong>Why the Algorithm Fails:</strong> Cloud storage flags this file as "blurry/low-resolution clutter" and routinely prompts me to delete it to free up 1.4 MB of space.
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-5" class="modal">
+      <div class="letter-paper">
+        <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
+        <span class="emotion-stamp">Unresolved Nostalgia</span>
+        <h2>A Song Shared Once in 2023</h2>
+        <p><strong>The Human Backstory:</strong> Someone sent this link late at night with three words: "reminded me of you." I skip it because hearing the intro hurts, yet deleting it feels like erasing the person who sent it.</p>
+        <div class="algo-box">
+          <strong>Why the Algorithm Fails:</strong> Streaming recommendation engines interpret a skip as dislike, slowly burying the track—unable to recognize that avoidance can be a form of attachment.
+        </div>
+      </div>
+    </div>
+
+    <div id="modal-6" class="modal">
+      <div class="letter-paper">
+        <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
+        <span class="emotion-stamp">Lingering Regret</span>
+        <h2>Faded Matinee Ticket Stubs</h2>
+        <p><strong>The Human Backstory:</strong> Two paper stubs kept in a coat pocket long after the theater lights came back on. Even though the printed title has faded away, holding the paper brings back the exact conversation on the walk to the car.</p>
+        <div class="algo-box">
+          <strong>Why the Algorithm Fails:</strong> Digital QR-code tickets vanish from mobile wallets 24 hours after an event ends, optimizing away the accidental physical souvenirs humans rely on to remember.
+        </div>
+      </div>
+    </div>
+
+    <footer class="box-footer">
+      <p>Honors Seminar V: Humans in the Age of Bots // Hand-curated without algorithmic sorting.</p>
+    </footer>
+
+  </div>
+</body>
 </html>
