@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Memory Box // Sentiment Archive</title>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -18,9 +18,13 @@
     <header class="box-lid">
       <div class="tape top-left"></div>
       <div class="tape top-right"></div>
-      <p class="stamp">HUMAN ARTIFACT // NON-ALGORITHMIC RELIQUARY</p>
+      <span class="sticker-star s1">&#10022;</span>
+      <span class="sticker-heart s2">&#9829;</span>
+      <span class="sticker-star s3">&#9733;</span>
+
+      <p class="stamp">HUMAN ARTIFACT // DIGITAL KEEPSAKE BOX</p>
       
-      <!-- Ransom-Note Cutout Title -->
+      <!-- Colorful Magazine Cutout Title -->
       <h1 class="cutout-title" aria-label="Memory Box">
         <span class="cut c1">M</span>
         <span class="cut c2">e</span>
@@ -44,8 +48,8 @@
       <!-- Interactive Lens Switcher Button -->
       <div class="lens-bar">
         <label for="algo-lens-toggle" class="lens-switch">
-          <span class="switch-human">Curator Lens: Human Sentiment</span>
-          <span class="switch-algo">Curator Lens: Algorithmic Audit (Click to Switch)</span>
+          <span class="switch-human">&#10024; Curator Lens: Human Sentiment (Click for Algorithmic Audit)</span>
+          <span class="switch-algo">&#9881; Curator Lens: Algorithmic Audit (Click for Human Sentiment)</span>
         </label>
       </div>
     </header>
@@ -58,10 +62,10 @@
       <input type="radio" name="emotion" id="filter-regret" class="hidden-control">
 
       <nav class="filter-tabs" aria-label="Filter keepsakes by emotion">
-        <label for="filter-all">All Keepsakes (6)</label>
-        <label for="filter-nostalgia">Unresolved Nostalgia</label>
-        <label for="filter-comfort">Quiet Comfort</label>
-        <label for="filter-regret">Lingering Regret</label>
+        <label for="filter-all" class="tab-all">&#9733; All Keepsakes (6)</label>
+        <label for="filter-nostalgia" class="tab-nostalgia">&#9825; Unresolved Nostalgia</label>
+        <label for="filter-comfort" class="tab-comfort">&#9788; Quiet Comfort</label>
+        <label for="filter-regret" class="tab-regret">&#9729; Lingering Regret</label>
       </nav>
 
       <!-- Scrapbook Grid -->
@@ -70,17 +74,17 @@
         <!-- Artifact 1 -->
         <div class="card-slot nostalgia">
           <input type="checkbox" id="preserve-1" class="preserve-check hidden-control" checked>
-          <article class="keepsake tilt-left">
-            <div class="washi-tape"></div>
+          <article class="keepsake card-pink tilt-left">
+            <div class="washi-tape tape-pink"></div>
             <div class="polaroid-frame ornate">
               <div class="photo-art art-hoodie">
-                <span class="art-icon">&#9825;</span>
+                <span class="art-icon">&#9829;</span>
                 <p class="human-copy">THRIFT FIND // 2004 TAG</p>
                 <p class="algo-copy">SKU_001 // WEAR: 68%</p>
               </div>
-              <p class="polaroid-caption">Faded Y2K Zip-Up</p>
+              <p class="polaroid-caption">Faded Y2K Zip-Up &#10022;</p>
             </div>
-            <span class="emotion-stamp human-copy">Unresolved Nostalgia</span>
+            <span class="emotion-stamp badge-pink human-copy">Unresolved Nostalgia</span>
             <span class="emotion-stamp algo-copy">CATEGORY: USED TEXTILE // LOW RESALE</span>
             <h2>The Oversized Thrift Hoodie</h2>
             <p class="snippet human-copy">Frayed cuffs, heavy faded cotton, and a metal zipper that still catches halfway up.</p>
@@ -89,7 +93,7 @@
               <a href="#modal-1" class="open-note">Inspect Artifact &rarr;</a>
               <label for="preserve-1" class="keep-toggle">
                 <span class="kept-text">&#9733; Kept in Box</span>
-                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+                <span class="archived-text">&#9734; Dimmed (Restore)</span>
               </label>
             </div>
           </article>
@@ -98,14 +102,14 @@
         <!-- Artifact 2 -->
         <div class="card-slot regret">
           <input type="checkbox" id="preserve-2" class="preserve-check hidden-control" checked>
-          <article class="keepsake tilt-right">
-            <div class="washi-tape pink"></div>
-            <div class="sticky-note">
+          <article class="keepsake card-lilac tilt-right">
+            <div class="washi-tape tape-yellow"></div>
+            <div class="sticky-note note-yellow">
               <p class="handwriting human-copy">"I kept typing and deleting this until 2:00 AM, then locked my phone and went to sleep..."</p>
               <p class="handwriting algo-copy">[UNSENT_DRAFT.TXT // 412 CHARS // IDLE 480 DAYS]</p>
-              <span class="date-stamp">Notes App // Unsent</span>
+              <span class="date-stamp">Notes App // Unsent &#9998;</span>
             </div>
-            <span class="emotion-stamp human-copy">Lingering Regret</span>
+            <span class="emotion-stamp badge-lilac human-copy">Lingering Regret</span>
             <span class="emotion-stamp algo-copy">CATEGORY: UNINDEXED TEXT // 4 KB</span>
             <h2>Unsent Notes App Draft</h2>
             <p class="snippet human-copy">Four paragraphs buried between a grocery list and organic chemistry reminders.</p>
@@ -114,7 +118,7 @@
               <a href="#modal-2" class="open-note">Inspect Artifact &rarr;</a>
               <label for="preserve-2" class="keep-toggle">
                 <span class="kept-text">&#9733; Kept in Box</span>
-                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+                <span class="archived-text">&#9734; Dimmed (Restore)</span>
               </label>
             </div>
           </article>
@@ -123,17 +127,17 @@
         <!-- Artifact 3 -->
         <div class="card-slot comfort">
           <input type="checkbox" id="preserve-3" class="preserve-check hidden-control" checked>
-          <article class="keepsake tilt-slight-left">
-            <div class="washi-tape"></div>
-            <div class="ticket-stub">
+          <article class="keepsake card-yellow tilt-slight-left">
+            <div class="washi-tape tape-mint"></div>
+            <div class="ticket-stub ticket-coral">
               <div class="ticket-top">
                 <span>BOOKSHOP RECEIPT</span>
                 <span>PG. 112</span>
               </div>
               <p class="ticket-main">CREASES &amp; BLACK INK</p>
-              <p class="ticket-sub">ADMIT ONE TO ESCAPISM</p>
+              <p class="ticket-sub">&#9733; ADMIT ONE TO ESCAPISM &#9733;</p>
             </div>
-            <span class="emotion-stamp human-copy">Quiet Comfort</span>
+            <span class="emotion-stamp badge-mint human-copy">Quiet Comfort</span>
             <span class="emotion-stamp algo-copy">CATEGORY: PAPER EPHEMERA // EXPIRED</span>
             <h2>Dog-Eared Mythology Paperback</h2>
             <p class="snippet human-copy">A cracked spine and a faded thermal receipt acting as a permanent time capsule.</p>
@@ -142,7 +146,7 @@
               <a href="#modal-3" class="open-note">Inspect Artifact &rarr;</a>
               <label for="preserve-3" class="keep-toggle">
                 <span class="kept-text">&#9733; Kept in Box</span>
-                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+                <span class="archived-text">&#9734; Dimmed (Restore)</span>
               </label>
             </div>
           </article>
@@ -151,17 +155,17 @@
         <!-- Artifact 4 -->
         <div class="card-slot comfort">
           <input type="checkbox" id="preserve-4" class="preserve-check hidden-control" checked>
-          <article class="keepsake tilt-slight-right">
-            <div class="washi-tape blue"></div>
+          <article class="keepsake card-sky tilt-slight-right">
+            <div class="washi-tape tape-pink"></div>
             <div class="polaroid-frame">
               <div class="photo-art art-study">
                 <span class="art-icon">&#9789;</span>
                 <p class="human-copy">03:14 AM // IMG_4092.PNG</p>
                 <p class="algo-copy">LOW_RES // BLUR_SCORE: 0.89</p>
               </div>
-              <p class="polaroid-caption">iced coffee &amp; desk lamp</p>
+              <p class="polaroid-caption">iced coffee &amp; desk lamp &#9825;</p>
             </div>
-            <span class="emotion-stamp human-copy">Quiet Comfort</span>
+            <span class="emotion-stamp badge-sky human-copy">Quiet Comfort</span>
             <span class="emotion-stamp algo-copy">CATEGORY: ACCIDENTAL CAPTURE // 1.4 MB</span>
             <h2>3:14 AM Accidental Screenshot</h2>
             <p class="snippet human-copy">A blurry camera roll capture saved right after finishing a brutal problem set.</p>
@@ -170,7 +174,7 @@
               <a href="#modal-4" class="open-note">Inspect Artifact &rarr;</a>
               <label for="preserve-4" class="keep-toggle">
                 <span class="kept-text">&#9733; Kept in Box</span>
-                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+                <span class="archived-text">&#9734; Dimmed (Restore)</span>
               </label>
             </div>
           </article>
@@ -179,17 +183,17 @@
         <!-- Artifact 5 -->
         <div class="card-slot nostalgia">
           <input type="checkbox" id="preserve-5" class="preserve-check hidden-control" checked>
-          <article class="keepsake tilt-right">
-            <div class="washi-tape blue"></div>
-            <div class="ticket-stub">
+          <article class="keepsake card-mint tilt-right">
+            <div class="washi-tape tape-lilac"></div>
+            <div class="ticket-stub ticket-blue">
               <div class="ticket-top">
                 <span>PLAYLIST EXPORT</span>
                 <span>04:12 MIN</span>
               </div>
               <p class="ticket-main">TRACK 07 // UNPLAYED</p>
-              <p class="ticket-sub">SHARED AT 11:58 PM</p>
+              <p class="ticket-sub">&#9835; SHARED AT 11:58 PM &#9835;</p>
             </div>
-            <span class="emotion-stamp human-copy">Unresolved Nostalgia</span>
+            <span class="emotion-stamp badge-pink human-copy">Unresolved Nostalgia</span>
             <span class="emotion-stamp algo-copy">CATEGORY: AUDIO STREAM // SKIPPED</span>
             <h2>A Song Shared Once in 2023</h2>
             <p class="snippet human-copy">Skipped every time it comes on shuffle, yet never removed from the playlist.</p>
@@ -198,7 +202,7 @@
               <a href="#modal-5" class="open-note">Inspect Artifact &rarr;</a>
               <label for="preserve-5" class="keep-toggle">
                 <span class="kept-text">&#9733; Kept in Box</span>
-                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+                <span class="archived-text">&#9734; Dimmed (Restore)</span>
               </label>
             </div>
           </article>
@@ -207,14 +211,14 @@
         <!-- Artifact 6 -->
         <div class="card-slot regret">
           <input type="checkbox" id="preserve-6" class="preserve-check hidden-control" checked>
-          <article class="keepsake tilt-left">
-            <div class="washi-tape pink"></div>
-            <div class="sticky-note">
+          <article class="keepsake card-peach tilt-left">
+            <div class="washi-tape tape-sky"></div>
+            <div class="sticky-note note-pink">
               <p class="handwriting human-copy">"Folded into a tiny square at the bottom of a tote bag—two movie stubs from a rainy Sunday."</p>
               <p class="handwriting algo-copy">[TICKET_STUB // EVENT_CONCLUDED // $0.00]</p>
-              <span class="date-stamp">Paper Stub // Faded</span>
+              <span class="date-stamp">Paper Stub // Faded &#10022;</span>
             </div>
-            <span class="emotion-stamp human-copy">Lingering Regret</span>
+            <span class="emotion-stamp badge-lilac human-copy">Lingering Regret</span>
             <span class="emotion-stamp algo-copy">CATEGORY: VOID BARCODE // OBSOLETE</span>
             <h2>Faded Matinee Ticket Stubs</h2>
             <p class="snippet human-copy">The ink has almost vanished, leaving two blank rectangles of cardstock that still carry an afternoon.</p>
@@ -223,7 +227,7 @@
               <a href="#modal-6" class="open-note">Inspect Artifact &rarr;</a>
               <label for="preserve-6" class="keep-toggle">
                 <span class="kept-text">&#9733; Kept in Box</span>
-                <span class="archived-text">&#9734; Dimmed (Click to Restore)</span>
+                <span class="archived-text">&#9734; Dimmed (Restore)</span>
               </label>
             </div>
           </article>
@@ -232,11 +236,11 @@
       </section>
     </main>
 
-    <!-- Unfolded Letter Modals with Interactive Perspective Tabs -->
+    <!-- Unfolded Letter Modals -->
     <div id="modal-1" class="modal">
       <div class="letter-paper">
         <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
-        <span class="emotion-stamp">Unresolved Nostalgia</span>
+        <span class="emotion-stamp badge-pink">Unresolved Nostalgia</span>
         <h2>The Oversized Thrift Hoodie</h2>
         <p><strong>The Human Backstory:</strong> Pulled from the back of a crowded rack on an ordinary afternoon, this piece carries the weight of an era I barely lived through yet somehow miss. Wearing it feels like borrowing someone else’s comfort.</p>
         <div class="algo-box">
@@ -248,7 +252,7 @@
     <div id="modal-2" class="modal">
       <div class="letter-paper">
         <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
-        <span class="emotion-stamp">Lingering Regret</span>
+        <span class="emotion-stamp badge-lilac">Lingering Regret</span>
         <h2>Unsent Notes App Draft</h2>
         <p><strong>The Human Backstory:</strong> Written when emotions were too loud to keep inside, left behind when silence felt safer. It has sat untouched for months, outlasting dozens of deleted photos.</p>
         <div class="algo-box">
@@ -260,7 +264,7 @@
     <div id="modal-3" class="modal">
       <div class="letter-paper">
         <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
-        <span class="emotion-stamp">Quiet Comfort</span>
+        <span class="emotion-stamp badge-mint">Quiet Comfort</span>
         <h2>Dog-Eared Mythology Paperback</h2>
         <p><strong>The Human Backstory:</strong> Every bent page corner marks a night spent escaping reality for a few hours. The faded receipt tucked inside page 112 preserves the exact afternoon I bought it.</p>
         <div class="algo-box">
@@ -272,7 +276,7 @@
     <div id="modal-4" class="modal">
       <div class="letter-paper">
         <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
-        <span class="emotion-stamp">Quiet Comfort</span>
+        <span class="emotion-stamp badge-sky">Quiet Comfort</span>
         <h2>3:14 AM Accidental Screenshot</h2>
         <p><strong>The Human Backstory:</strong> Taken by accident when locking my screen late at night. Looking at it brings back the exact quiet of a desk lamp and the relief of finally surviving finals week.</p>
         <div class="algo-box">
@@ -284,7 +288,7 @@
     <div id="modal-5" class="modal">
       <div class="letter-paper">
         <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
-        <span class="emotion-stamp">Unresolved Nostalgia</span>
+        <span class="emotion-stamp badge-pink">Unresolved Nostalgia</span>
         <h2>A Song Shared Once in 2023</h2>
         <p><strong>The Human Backstory:</strong> Someone sent this link late at night with three words: "reminded me of you." I skip it because hearing the intro hurts, yet deleting it feels like erasing the person who sent it.</p>
         <div class="algo-box">
@@ -296,7 +300,7 @@
     <div id="modal-6" class="modal">
       <div class="letter-paper">
         <a href="#" class="close-letter">[ &times; Put Back in Box ]</a>
-        <span class="emotion-stamp">Lingering Regret</span>
+        <span class="emotion-stamp badge-lilac">Lingering Regret</span>
         <h2>Faded Matinee Ticket Stubs</h2>
         <p><strong>The Human Backstory:</strong> Two paper stubs kept in a coat pocket long after the theater lights came back on. Even though the printed title has faded away, holding the paper brings back the exact conversation on the walk to the car.</p>
         <div class="algo-box">
